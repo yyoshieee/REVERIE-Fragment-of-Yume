@@ -2,6 +2,9 @@
 A 3D cozy city-building and decoration game developed in Python for Autodesk Maya.
 Created as a Year 2 final project for the **APPLIED PROGRAMMING FOR DIGITAL TECHNOLOGY** course.
 
+## Gameplay Demo
+https://github.comื่อผู้ใช้ของคุณ/REVERIE-Fragment-of-Yume/raw/main/REVERIE_project/demo_video.mp4
+
 ## Built With
 * **Software:** Autodesk Maya
 * **Language:** Python (`maya.cmds`, `os`)
